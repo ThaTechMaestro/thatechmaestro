@@ -2,4 +2,4 @@ Building, scaling and operating distributed systems and control-plane infrastruc
 
 Reliable and secure autonomous execution at scale
 
-[x01ai.infra@gmail.com](mailto:x01ai.infra@gmail.com)
+[abubakar.cfn@gmail.com](mailto:abubakar.cfn@gmail.com)
